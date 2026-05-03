@@ -1,0 +1,17 @@
+numpy
+pandas
+scikit-learn
+xgboost
+lightgbm
+torch
+torchvision
+efficientnet_pytorch
+rasterio
+geopandas
+shapely
+h5py
+netCDF4
+matplotlib
+seaborn
+requests
+tqdm
